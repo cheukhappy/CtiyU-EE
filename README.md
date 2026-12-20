@@ -1,2 +1,2 @@
-# CtiyU--EE
+# CtiyU-EE
 CDE major course
