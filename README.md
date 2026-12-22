@@ -25,7 +25,6 @@ The materials and course reviews in this repository are shared for personal stud
 |---|---|
 | EE1001 | Mainly basic logic concepts, so the course isn't particularly difficult. The Indian professor teaches reasonably well.<br><br>**Tips:** Practise past papers. MC questions are easy, but LQs can be insanely difficult, especially in the final! |
 | EE1004 | Covers graph theory and matrices, including some HKDSE M2-level mathematics.<br><br>**Tips:** Be careful with the calculations and remember to attend labs! |
-| GE1354 | A micro:bit project-based course. Fun if you know what you're doing, but a nightmare otherwise. Enjoy making things with your groupmates? You'll probably like it.<br><br>**Tips:** Use generative AI for coding if permitted. Don't waste time coding everything from scratch! |
 | GE1401 | - |
 | MA1200 | Basic algebra and calculus. Quite easy if you have a decent mathematical foundation. Most content can be self-studied with YouTube and AI.<br><br>**Tips:** I found it easy, but many students still fail. Don't underestimate it! |
 | CS1302 | Relatively easy, even without prior ICT knowledge. However, the professor's teaching isn't particularly effective, so self-study is recommended.<br><br>**Tips:** In my year, both exams were computer-based. Complete all past exercises and you should be fine. If they're paper-based, I can't help you! |
@@ -36,6 +35,7 @@ The materials and course reviews in this repository are shared for personal stud
 |---|---|
 | EE1002 | Probably the hardest Year 1 course, focusing on circuit analysis. The professor wrote his own textbook and teaches reasonably well. Attend the lectures!<br><br>**Tips:** Understand the concepts instead of memorising formulas. Use AI and YouTube when stuck. |
 | GE2410 | - |
+| GE1354 | A micro:bit project-based course. Fun if you know what you're doing, but a nightmare otherwise. Enjoy making things with your groupmates? You'll probably like it.<br><br>**Tips:** Use generative AI for coding if permitted. Don't waste time coding everything from scratch! |
 | MA1201 | Similar to MA1200. Manageable with consistent self-study, but don't underestimate it.<br><br>**Tips:** Practise past papers and be careful with the topics. |
 | PHY1101 | Relatively easy to self-study. The professor can be easily irritated, so independent learning may be preferable.<br><br>**Tips:** Assignments are mostly taken from the textbook. You can often find the questions and solutions online. |
 
